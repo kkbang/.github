@@ -1,4 +1,6 @@
-# kkbang
+<img width="1408" height="768" alt="Gemini_Generated_Image_ojmwheojmwheojmw" src="https://github.com/user-attachments/assets/204ddaaf-c9cd-49fa-acaa-8d18e4e6f510" />
+
+# Liecense Detector
 
 오픈소스 라이선스 코드의 무단 복제와 리팩터링을 탐지하는 ML 기반 코드 유사도 검색 시스템입니다.
 
